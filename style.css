@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поздравление 🌷</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 40px;
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 5px #ff6b6b); }
+            to { filter: drop-shadow(0 0 20px #ffd93d); }
+        }
+
+        .options {
+            margin-bottom: 30px;
+        }
+
+        .option {
+            display: inline-block;
+            background: rgba(255,255,255,0.8);
+            padding: 15px 25px;
+            margin: 10px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .option:hover {
+            transform: scale(1.1);
+            background: rgba(255,255,255,1);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            background: linear-gradient(45deg, #764ba2 0%, #667eea 100%);
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .option { font-size: 1.2em; padding: 12px 20px; }
+            .btn { font-size: 1em; padding: 12px 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌷 Создай поздравление 🌷</h1>
+        <div class="options">
+            <div class="option" onclick="selectOption('Мама')">Мама</div>
+            <div class="option" onclick="selectOption('Сестра')">Сестра</div>
+        </div>
+        <button class="btn" onclick="createGreeting()">Создать</button>
+    </div>
+
+    <script>
+        let selected = '';
+
+        function selectOption(option) {
+            selected = option;
+            alert('Выбрано: ' + option); // Здесь можно добавить логику генерации
+        }
+
+        function createGreeting() {
+            if (!selected) {
+                alert('Выберите получателя!');
+                return;
+            }
+            alert('Поздравление для ' + selected + ' создано! 🌟');
+            // Здесь добавьте вашу логику создания поздравления
+        }
+    </script>
+</body
+</html>
